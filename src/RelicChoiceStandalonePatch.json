@@ -1,0 +1,11 @@
+{
+  "id": "RelicChoiceStandalonePatch",
+  "name": "[Patch] Relic Reward Choice: run without STS2 Mod Manager",
+  "author": "LoserCorgi",
+  "description": "Lets a verified RelicRewardChoice load without STS2 Mod Manager installed. Does nothing for other versions or when STS2 Mod Manager is present.",
+  "version": "1.0.0",
+  "has_pck": false,
+  "has_dll": true,
+  "affects_gameplay": false,
+  "dependencies": []
+}

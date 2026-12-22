@@ -1,0 +1,21 @@
+{
+ "target": "RelicRewardChoice",
+ "waived": "STS2ModManager",
+ "builds": [
+  {
+   "version": "1.8.3",
+   "sha256": "48a0b5902016531b323965d216755be515a5bb060c914b14fe2165c5cdb7d6ce",
+   "enabled": true,
+   "basis": "Its only use of STS2ModManager is one method, marked not-inlinable, that runs only after an assembly named STS2ModManager is found loaded; otherwise it registers its settings with ModConfig. It is loaded and plays correctly in the game without STS2ModManager (game v0.115.0)."
+  },
+  {
+   "version": "1.8.3",
+   "sha256": "c14d3ef1db5072e96f9f5ba28125d5b2451b46b4af9d18e9ed0db547d6f05124",
+   "enabled": false,
+   "basis": "An earlier build under the same version number. The same guard is in its code, but it was not run in the game, so it is not on the allow-list."
+  }
+ ],
+ "not_applicable": [
+  {"version": "1.7.12", "reason": "Does not declare STS2ModManager as a dependency."}
+ ]
+}
